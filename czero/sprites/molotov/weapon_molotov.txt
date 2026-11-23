@@ -1,5 +1,3 @@
-3
-weapon			640 molotov/640sisa28	0	45	170	45
-weapon_s		640 molotov/640sisa28	0	45	170	45
-ammo			640 molotov/640sisa28	182	8	25	40
-
+2
+weapon    640 640hud17 0 0 340 90
+weapon_s  640 640hud18 0 0 340 90
