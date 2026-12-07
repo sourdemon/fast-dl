@@ -5,5 +5,5 @@
 models/qloader.mdl
 models/qtruck.mdl
 models/truck.mdl
-overviews/de_quarry.bmp
-overviews/de_quarry.txt
+overviews/de_quarry_final.bmp
+overviews/de_quarry_final.txt

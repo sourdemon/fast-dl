@@ -1,0 +1,14 @@
+// overview description file for de_quarry.bsp
+
+global 
+{
+	ZOOM	1.16
+	ORIGIN	-763.50	70.13	-5
+	ROTATED	0
+}
+
+layer 
+{
+	IMAGE	"overviews/de_quarry.bmp"
+	HEIGHT	-5
+}
